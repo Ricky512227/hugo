@@ -142,6 +142,7 @@ func (f Caches) GetResourceCache() *Cache {
 	return f[CacheKeyGetResource]
 }
 
+// DecodeConfig handles the operation
 func DecodeConfig(fs afero.Fs, bcfg config.BaseConfig, m map[string]any) (Configs, error) {
 	c := make(Configs)
 	valid := make(map[string]bool)
